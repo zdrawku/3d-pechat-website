@@ -359,5 +359,99 @@
     "hasEuroCoins": false,
     "featured": true,
     "tags": ["starship", "spacex", "super heavy", "rocket", "rocket lamp", "led lamp kit", "bambu lamp kit", "desk lamp", "night light", "space"]
+  },
+  {
+    "id": 21,
+    "linkId": "sgavaema-kola-za-sglobyavane",
+    "name": "Сгъваема кола за сглобяване",
+    "description": "Червена кола, отпечатана като плоска разгъвка – с фарове, стъкла и гуми направо в печата. Сгъва се по линиите и се захваща с малки езичета в обемен модел. Забавен подарък и занимание за деца.",
+    "frontImage": "/assets/real-images/sgavaema-kola-za-sglobyavane.webp",
+    "backImage": "/assets/real-images/sgavaema-kola-za-sglobyavane-back.webp",
+    "dateAdded": "2026-12-13",
+    "hasOldCoins": false,
+    "hasEuroCoins": false,
+    "tags": ["кола", "играчка", "сгъваем модел", "модел за сглобяване", "подарък за дете", "занимание за деца", "3D принтирана кола"]
+  },
+  {
+    "id": 22,
+    "linkId": "spiralna-koledna-elha",
+    "name": "Спирална коледна елха",
+    "description": "Червено-зелена елха със звезда на върха от два спирални дяла, които се завиват един в друг – разглобява се и се сглобява с едно завъртане. Коледна декорация и забавление за ръцете.",
+    "frontImage": "/assets/real-images/spiralna-koledna-elha.webp",
+    "backImage": "/assets/real-images/spiralna-koledna-elha-back.webp",
+    "dateAdded": "2026-12-13",
+    "hasOldCoins": false,
+    "hasEuroCoins": false,
+    "tags": ["коледа", "елха", "коледна елха", "коледна декорация", "спирала", "фиджет", "коледен подарък", "подарък"]
+  },
+  {
+    "id": 23,
+    "linkId": "statuetka-za-lekar-sadova-hirurgiya",
+    "name": "Статуетка за лекар – съдова хирургия",
+    "description": "Статуетка с червени разклонени кръвоносни съдове върху черна основа и табелка с надпис по избор – тук „Доктор, съдова хирургия, професия с пулс“. Подарък за лекар за празник, юбилей или повод в клиниката.",
+    "frontImage": "/assets/real-images/statuetka-za-lekar-sadova-hirurgiya.webp",
+    "backImage": "/assets/real-images/statuetka-za-lekar-sadova-hirurgiya-back.webp",
+    "dateAdded": "2026-12-13",
+    "hasOldCoins": false,
+    "hasEuroCoins": false,
+    "tags": ["статуетка", "награда", "подарък за лекар", "съдова хирургия", "лекар", "медицина", "персонализиран подарък", "табелка"]
+  },
+  {
+    "id": 24,
+    "linkId": "reztsi-i-pechati-za-kurabiyki",
+    "name": "Резци и печати за курабийки",
+    "description": "Резци за сладки в различни форми – човече, елха, къщичка, китара и други, или по ваша рисунка. Има и печати, които оставят релефна шарка върху тестото.",
+    "frontImage": "/assets/real-images/reztsi-i-pechati-za-kurabiyki.webp",
+    "backImage": "/assets/real-images/reztsi-i-pechati-za-kurabiyki-back.webp",
+    "dateAdded": "2026-12-13",
+    "hasOldCoins": false,
+    "hasEuroCoins": false,
+    "tags": ["резци за сладки", "форми за курабийки", "печат за курабийки", "коледни сладки", "меденки", "печене", "по поръчка", "подарък"]
+  },
+  {
+    "id": 25,
+    "linkId": "koledna-kartichka-konstruktor",
+    "name": "Коледна картичка-конструктор",
+    "description": "Коледна картичка във вид на рамка с детайли за изваждане – къщичка от меденки, снежинки и надпис „Merry Christmas“, които се сглобяват в малка декорация.",
+    "frontImage": "/assets/real-images/koledna-kartichka-konstruktor.webp",
+    "dateAdded": "2026-12-13",
+    "hasOldCoins": false,
+    "hasEuroCoins": false,
+    "tags": ["коледна картичка", "картичка", "коледа", "конструктор", "къщичка от меденки", "снежинки", "коледен подарък", "подарък"]
+  },
+  {
+    "id": 26,
+    "linkId": "grimoar-relefni-koritsi-za-kniga",
+    "name": "Гримоар – релефни корици за книга",
+    "description": "Многоцветни релефни корици във вид на старинен гримоар – череп и златисти орнаменти отпред, инициали по избор отзад. Залепват се върху обикновена книга; този беше направен за репертоар за косплей събитие.",
+    "frontImage": "/assets/real-images/grimoar-relefni-koritsi-za-kniga.webp",
+    "backImage": "/assets/real-images/grimoar-relefni-koritsi-za-kniga-back.webp",
+    "dateAdded": "2026-12-13",
+    "hasOldCoins": false,
+    "hasEuroCoins": false,
+    "tags": ["гримоар", "косплей", "корица за книга", "череп", "монограм", "инициали", "ролеви игри", "фентъзи", "подарък"]
+  },
+  {
+    "id": 27,
+    "linkId": "tabela-za-byuro-s-logo-i-imena",
+    "name": "Табела за бюро с лого и имена",
+    "description": "Многоцветна табела за бюро или рецепция с логото и името на фирмата и вашето име, със стойка отзад. Изработва се по вашия дизайн или по ваше лого.",
+    "frontImage": "/assets/real-images/tabela-za-byuro-s-logo-i-imena.webp",
+    "dateAdded": "2026-12-13",
+    "hasOldCoins": false,
+    "hasEuroCoins": false,
+    "tags": ["табела", "табела за бюро", "табелка с име", "фирмено лого", "офис", "фирмен подарък", "рецепция", "персонализиран"]
+  },
+  {
+    "id": 28,
+    "linkId": "kola-payak",
+    "name": "Кола-паяк",
+    "description": "Черни паешки крака с шаси, върху които се закрепва червена количка – страшна и смешна играчка за деца, които обичат колите.",
+    "frontImage": "/assets/real-images/kola-payak.webp",
+    "backImage": "/assets/real-images/kola-payak-back.webp",
+    "dateAdded": "2026-12-13",
+    "hasOldCoins": false,
+    "hasEuroCoins": false,
+    "tags": ["играчка", "кола", "паяк", "кола-паяк", "подарък за дете", "хелоуин", "смешен подарък"]
   }
 ]

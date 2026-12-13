@@ -118,5 +118,45 @@
     "name": "“King and Queen” figurine — 3D printed decoration with a heart and crowns",
     "description": "A striking 3D printed heart-shaped figurine with a crowned lion and lioness — a symbol of strong love and the bond between two people. Size: 15 × 20 cm — an original gift for a loved one or a stylish decoration for the home.",
     "tags": ["gift", "figurine"]
+  },
+  "sgavaema-kola-za-sglobyavane": {
+    "name": "Foldable car to assemble",
+    "description": "A red car printed flat, with its headlights, windows and wheels in the print. It folds along its lines and locks with small tabs into a 3D model. A fun gift and a hands-on activity for children.",
+    "tags": ["car", "toy", "foldable model", "model kit", "gift for a child", "kids activity", "3D printed car"]
+  },
+  "spiralna-koledna-elha": {
+    "name": "Spiral Christmas tree",
+    "description": "A red and green tree with a star on top, made of two spiral parts that screw into each other — it comes apart and back together with a twist. A Christmas decoration and something to fidget with.",
+    "tags": ["Christmas", "tree", "Christmas tree", "Christmas decoration", "spiral", "fidget", "Christmas gift", "gift"]
+  },
+  "statuetka-za-lekar-sadova-hirurgiya": {
+    "name": "Figurine for a doctor — vascular surgery",
+    "description": "A figurine of red branching blood vessels on a black base, with a plaque carrying the text of your choice — here “Doctor, vascular surgery, a profession with a pulse”. A gift for a doctor for a holiday, an anniversary or an occasion at the clinic.",
+    "tags": ["figurine", "award", "gift for a doctor", "vascular surgery", "doctor", "medicine", "personalised gift", "plaque"]
+  },
+  "reztsi-i-pechati-za-kurabiyki": {
+    "name": "Cookie cutters and stamps",
+    "description": "Cookie cutters in many shapes — a gingerbread man, a tree, a house, a guitar and more, or made from your own drawing. There are stamps too, which press a raised pattern into the dough.",
+    "tags": ["cookie cutters", "cookie shapes", "cookie stamp", "Christmas cookies", "gingerbread", "baking", "custom", "gift"]
+  },
+  "koledna-kartichka-konstruktor": {
+    "name": "Christmas kit card",
+    "description": "A Christmas card shaped like a model-kit frame, with pieces to snap out — a gingerbread house, snowflakes and a “Merry Christmas” sign — that assemble into a small decoration.",
+    "tags": ["Christmas card", "card", "Christmas", "model kit", "gingerbread house", "snowflakes", "Christmas gift", "gift"]
+  },
+  "grimoar-relefni-koritsi-za-kniga": {
+    "name": "Grimoire — relief covers for a book",
+    "description": "Multi-colour relief covers in the style of an antique grimoire — a skull and gold ornaments on the front, initials of your choice on the back. They are glued onto an ordinary book; this one became a repertoire book for a cosplay event.",
+    "tags": ["grimoire", "cosplay", "book cover", "skull", "monogram", "initials", "role-playing games", "fantasy", "gift"]
+  },
+  "tabela-za-byuro-s-logo-i-imena": {
+    "name": "Desk sign with logo and names",
+    "description": "A multi-colour sign for a desk or reception with your company's logo and name and your own name, on a stand at the back. Made to your design or from your logo.",
+    "tags": ["sign", "desk sign", "name plate", "company logo", "office", "corporate gift", "reception", "personalised"]
+  },
+  "kola-payak": {
+    "name": "Spider car",
+    "description": "Black spider legs with a chassis that a red toy car clips onto — a scary and funny toy for children who love cars.",
+    "tags": ["toy", "car", "spider", "spider car", "gift for a child", "Halloween", "funny gift"]
   }
 }
