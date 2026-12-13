@@ -5,16 +5,19 @@ import post2 from "../../assets/blogs/3d-printing-in-sofia-for-your-project.md";
 import post3 from "../../assets/blogs/3d-printing-technologies.md";
 import post4 from "../../assets/blogs/3d-printirane-na-warhammer-nay-gotinite-figurki-teren-i-aksesoari.md";
 import post5 from "../../assets/blogs/3d-printirani-obuvki.md";
-import post6 from "../../assets/blogs/barzi-i-umni-3d-printeri.md";
-import post7 from "../../assets/blogs/infill-pri-3d-pechat-platnost-zdravina-i-filament.md";
-import post8 from "../../assets/blogs/izglazhdane-na-pla-pri-3d-printirane-raboteshti-metodi-za-gladak-finish.md";
-import post9 from "../../assets/blogs/kak-da-pechelim-ot-3d-printiraneto.md";
-import post10 from "../../assets/blogs/litofan-s-3d-printirane-kak-da-prevarnesh-snimka-v-svetesht-model.md";
-import post11 from "../../assets/blogs/monetna-karta-bulgarski-evro-moneti.md";
-import post12 from "../../assets/blogs/pla-pla-pla-pro-i-pln-razliki-i-izbor.md";
-import post13 from "../../assets/blogs/prozrachen-i-poluprozrachen-pla-filament-svetlopropuskliv-3d-pechat.md";
-import post14 from "../../assets/blogs/standstrap-3d-printiran-stoper-za-snoubord.md";
-import post15 from "../../assets/blogs/what-is-3d-printing.md";
+import post6 from "../../assets/blogs/bambu-lab-a2l-sreshtu-a1-i-p1s-koy-3d-printer-da-izberete.md";
+import post7 from "../../assets/blogs/barzi-i-umni-3d-printeri.md";
+import post8 from "../../assets/blogs/infill-pri-3d-pechat-platnost-zdravina-i-filament.md";
+import post9 from "../../assets/blogs/izglazhdane-na-pla-pri-3d-printirane-raboteshti-metodi-za-gladak-finish.md";
+import post10 from "../../assets/blogs/kak-da-pechelim-ot-3d-printiraneto.md";
+import post11 from "../../assets/blogs/litofan-s-3d-printirane-kak-da-prevarnesh-snimka-v-svetesht-model.md";
+import post12 from "../../assets/blogs/monetna-karta-bulgarski-evro-moneti.md";
+import post13 from "../../assets/blogs/pla-pla-pla-pro-i-pln-razliki-i-izbor.md";
+import post14 from "../../assets/blogs/prozrachen-i-poluprozrachen-pla-filament-svetlopropuskliv-3d-pechat.md";
+import post15 from "../../assets/blogs/standstrap-3d-printiran-stoper-za-snoubord.md";
+import post16 from "../../assets/blogs/vidove-filament-za-3d-printirane-kak-da-izberete-pravilniya-material.md";
+import post17 from "../../assets/blogs/what-is-3d-printing.md";
+import post18 from "../../assets/blogs/zits-i-blobs-pri-3d-printirane-prichini-i-resheniya.md";
 
 /** Lets scripts/preload-locale-chunks.js find this chunk in the build (dynamic imports keep every export). */
 export const CHUNK_MARKER = "blog-content:bg";
@@ -26,14 +29,17 @@ export const BLOG_CONTENT: Record<string, string> = {
   "3d-printing-technologies": post3,
   "3d-printirane-na-warhammer-nay-gotinite-figurki-teren-i-aksesoari": post4,
   "3d-printirani-obuvki": post5,
-  "barzi-i-umni-3d-printeri": post6,
-  "infill-pri-3d-pechat-platnost-zdravina-i-filament": post7,
-  "izglazhdane-na-pla-pri-3d-printirane-raboteshti-metodi-za-gladak-finish": post8,
-  "kak-da-pechelim-ot-3d-printiraneto": post9,
-  "litofan-s-3d-printirane-kak-da-prevarnesh-snimka-v-svetesht-model": post10,
-  "monetna-karta-bulgarski-evro-moneti": post11,
-  "pla-pla-pla-pro-i-pln-razliki-i-izbor": post12,
-  "prozrachen-i-poluprozrachen-pla-filament-svetlopropuskliv-3d-pechat": post13,
-  "standstrap-3d-printiran-stoper-za-snoubord": post14,
-  "what-is-3d-printing": post15
+  "bambu-lab-a2l-sreshtu-a1-i-p1s-koy-3d-printer-da-izberete": post6,
+  "barzi-i-umni-3d-printeri": post7,
+  "infill-pri-3d-pechat-platnost-zdravina-i-filament": post8,
+  "izglazhdane-na-pla-pri-3d-printirane-raboteshti-metodi-za-gladak-finish": post9,
+  "kak-da-pechelim-ot-3d-printiraneto": post10,
+  "litofan-s-3d-printirane-kak-da-prevarnesh-snimka-v-svetesht-model": post11,
+  "monetna-karta-bulgarski-evro-moneti": post12,
+  "pla-pla-pla-pro-i-pln-razliki-i-izbor": post13,
+  "prozrachen-i-poluprozrachen-pla-filament-svetlopropuskliv-3d-pechat": post14,
+  "standstrap-3d-printiran-stoper-za-snoubord": post15,
+  "vidove-filament-za-3d-printirane-kak-da-izberete-pravilniya-material": post16,
+  "what-is-3d-printing": post17,
+  "zits-i-blobs-pri-3d-printirane-prichini-i-resheniya": post18
 };

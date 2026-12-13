@@ -287,6 +287,24 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://3dpechat.bg/blog/vidove-filament-za-3d-printirane-kak-da-izberete-pravilniya-material/</loc>
+    <lastmod>2026-12-13T10:00:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://3dpechat.bg/blog/zits-i-blobs-pri-3d-printirane-prichini-i-resheniya/</loc>
+    <lastmod>2026-12-13T10:00:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://3dpechat.bg/blog/bambu-lab-a2l-sreshtu-a1-i-p1s-koy-3d-printer-da-izberete/</loc>
+    <lastmod>2026-12-13T10:00:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 
   <!-- Blog Posts: English -->
   <url>
