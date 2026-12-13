@@ -230,5 +230,47 @@ export const BLOG_POSTS: BlogPost[] = [
     keywords: ['3D печат по поръчка', '3D печат София', '3D принтиране видео', '3D отпечатани проекти', 'разделители за книги', 'монетник България', 'прототипи', '3D Печат България'],
     dateModified: new Date('2026-10-14')
   },
+  {
+    id: '19',
+    title: 'Видове филамент за 3D принтиране: как да изберете правилния материал',
+    description: 'Сравнение на PLA, PETG, ABS, ASA, TPU, найлон и поликарбонат: свойства, настройки за печат, съхранение и кой материал за какво е подходящ.',
+    seoTitle: 'Видове филамент за 3D печат: PLA, PETG, TPU, ABS | 3D Печат България',
+    slug: 'vidove-filament-za-3d-printirane-kak-da-izberete-pravilniya-material',
+    route: '/blog/vidove-filament-za-3d-printirane-kak-da-izberete-pravilniya-material',
+    date: new Date('2026-12-13'),
+    imageUrl: 'assets/blogs/images/vidove-filament-za-3d-printirane-kak-da-izberete-pravilniya-material-cover.webp',
+    tags: ['Филамент', 'Материали', 'PLA', 'PETG', 'TPU', 'ABS', 'Ръководство'],
+    author: '3D Печат България',
+    keywords: ['видове филамент', 'филамент за 3D принтер', 'PLA или PETG', 'PLA срещу PETG', 'TPU филамент', 'ABS филамент', 'материали за 3D печат', 'избор на филамент', 'съхранение на филамент'],
+    dateModified: new Date('2026-12-13')
+  },
+  {
+    id: '20',
+    title: 'Zits и blobs при 3D принтиране: причини и решения',
+    description: 'Как да разпознаете и отстраните zits, blobs и видимия Z-шев при 3D печат: температура, поток, ретракция, позиция на шева и Pressure Advance.',
+    seoTitle: 'Zits и blobs при 3D печат: причини и решения | 3D Печат България',
+    slug: 'zits-i-blobs-pri-3d-printirane-prichini-i-resheniya',
+    route: '/blog/zits-i-blobs-pri-3d-printirane-prichini-i-resheniya',
+    date: new Date('2026-12-13'),
+    imageUrl: 'assets/blogs/images/zits-i-blobs-pri-3d-printirane-prichini-i-resheniya-cover.webp',
+    tags: ['Дефекти', 'Качество на печат', 'Настройки', 'Ретракция', 'Z-шев', 'FDM'],
+    author: '3D Печат България',
+    keywords: ['zits 3D печат', 'blobs 3D печат', 'Z seam', 'дефекти при 3D печат', 'ретракция', 'pressure advance', 'linear advance', 'калибриране на поток', 'качество на 3D печат'],
+    dateModified: new Date('2026-12-13')
+  },
+  {
+    id: '21',
+    title: 'Bambu Lab A2L срещу A1 и P1S: кой 3D принтер да изберете?',
+    description: 'Сравнение на Bambu Lab A2L, A1 и P1S: работен обем, конструкция, AMS и материали. Кой 3D принтер за какво е подходящ – с опит от A1 Combo.',
+    seoTitle: 'Bambu Lab A2L срещу A1 и P1S: кой да изберете | 3D Печат България',
+    slug: 'bambu-lab-a2l-sreshtu-a1-i-p1s-koy-3d-printer-da-izberete',
+    route: '/blog/bambu-lab-a2l-sreshtu-a1-i-p1s-koy-3d-printer-da-izberete',
+    date: new Date('2026-12-13'),
+    imageUrl: 'assets/blogs/images/bambu-lab-a2l-sreshtu-a1-i-p1s-koy-3d-printer-da-izberete-cover.webp',
+    tags: ['Bambu Lab', '3D принтери', 'Сравнение', 'A2L', 'A1', 'P1S'],
+    author: '3D Печат България',
+    keywords: ['Bambu Lab A2L', 'Bambu Lab A1', 'Bambu Lab P1S', 'A2L срещу A1', 'A1 или P1S', 'кой 3D принтер да избера', '3D принтер за начинаещи', 'Bambu Lab България', 'AMS lite'],
+    dateModified: new Date('2026-12-13')
+  },
   // Add more blog posts here as you create them
 ];
