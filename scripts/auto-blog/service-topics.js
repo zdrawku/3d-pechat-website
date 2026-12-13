@@ -1,6 +1,6 @@
 // Buyer-intent topics (AI-VISIBILITY-PLAN.md Phase 4.3): articles that answer
 // the questions people ask an AI assistant or a search engine right before
-// they order — "how much does it cost", "can you make this spare part", "I only
+// they order — "how much does it cost", "can you model it from a sketch", "I only
 // have a photo", "which file do I send". getTopicIdea() takes these FIRST, in
 // order, until each one is published; then it goes back to scraping.
 //
@@ -9,11 +9,6 @@
 // never written twice. Facts in the article come only from business.json (the
 // prompt embeds its `facts` and `neverClaim`) — no invented prices or cases.
 module.exports = [
-  {
-    slug: 'rezervna-chast-s-3d-pechat',
-    topic: 'Резервна част с 3D печат: как да поръчате детайл, който вече не се произвежда',
-    summary: 'Как се изработва резервна част по счупен образец, снимка или размери: какво да измерите и снимате, кога FDM печат с PLA е подходящ и кога не, колко време отнема и как протича поръчката.'
-  },
   {
     slug: '3d-modelirane-po-ideya-skica-ili-snimka',
     topic: '3D печат по идея, скица или снимка: как работи 3D моделирането по поръчка',
