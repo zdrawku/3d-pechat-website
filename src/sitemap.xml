@@ -305,6 +305,15 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://3dpechat.bg/blog/kripteks-podarak-s-taen-kod/</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://3dpechat.bg/blog/kripteks-podarak-s-taen-kod/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dpechat.bg/en/blog/cryptex-gift-secret-code/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dpechat.bg/blog/kripteks-podarak-s-taen-kod/"/>
+    <lastmod>2026-12-14T10:00:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 
   <!-- Blog Posts: English -->
   <url>
@@ -376,6 +385,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://3dpechat.bg/en/blog/custom-3d-printing-sofia-video/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3dpechat.bg/blog/3d-pechat-po-porachka-sofia-video/"/>
     <lastmod>2026-10-19T10:00:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://3dpechat.bg/en/blog/cryptex-gift-secret-code/</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://3dpechat.bg/blog/kripteks-podarak-s-taen-kod/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dpechat.bg/en/blog/cryptex-gift-secret-code/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dpechat.bg/blog/kripteks-podarak-s-taen-kod/"/>
+    <lastmod>2026-12-14T10:00:00+01:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

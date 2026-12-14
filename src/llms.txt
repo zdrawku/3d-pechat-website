@@ -38,6 +38,7 @@ The main pages and a selection of blog articles are also available in English. E
 - [See How We Work: Custom 3D Printing in Sofia (Video)](https://3dpechat.bg/en/blog/custom-3d-printing-sofia-video/): Custom 3D printing in Sofia in a 60-second video: bookmarks, coin cards, prototypes and functional parts, plus how an order goes from idea to finished part.
 - [StandStrap: How I Designed a 3D Printed Snowboard Stopper](https://3dpechat.bg/en/blog/standstrap-3d-printed-snowboard-stopper/): StandStrap is a 3D printed snowboard stopper that clips onto your board's edge so you can strap in standing up. My design, print settings and how to get one.
 - [Bulgarian Euro Coin Card: Holds the Full Set from 1 Cent to 2 Euro](https://3dpechat.bg/en/blog/bulgarian-euro-coin-holder-card/): A 3D printed coin card for Bulgarian euro coins that holds the full set from 1 cent to 2 euro, in five designs. A keepsake of Bulgaria's first euro coins.
+- [3D Printed Cryptex Gift: Choose Your Own Secret Code](https://3dpechat.bg/en/blog/cryptex-gift-secret-code/): A cryptex is a locking cylinder that only opens with the secret word you choose. Learn how it works, pick your code word, and order one printed in PLA.
 
 ## Факти
 
@@ -99,3 +100,4 @@ The main pages and a selection of blog articles are also available in English. E
 - [Видове филамент за 3D принтиране: как да изберете правилния материал](https://3dpechat.bg/blog/vidove-filament-za-3d-printirane-kak-da-izberete-pravilniya-material/): Сравнение на PLA, PETG, ABS, ASA, TPU, найлон и поликарбонат: свойства, настройки за печат, съхранение и кой материал за какво е подходящ.
 - [Zits и blobs при 3D принтиране: причини и решения](https://3dpechat.bg/blog/zits-i-blobs-pri-3d-printirane-prichini-i-resheniya/): Как да разпознаете и отстраните zits, blobs и видимия Z-шев при 3D печат: температура, поток, ретракция, позиция на шева и Pressure Advance.
 - [Bambu Lab A2L срещу A1 и P1S: кой 3D принтер да изберете?](https://3dpechat.bg/blog/bambu-lab-a2l-sreshtu-a1-i-p1s-koy-3d-printer-da-izberete/): Сравнение на Bambu Lab A2L, A1 и P1S: работен обем, конструкция, AMS и материали. Кой 3D принтер за какво е подходящ – с опит от A1 Combo.
+- [Криптекс: подарък с таен код, който вие сами избирате](https://3dpechat.bg/blog/kripteks-podarak-s-taen-kod/): Криптекс от 3D печат: кутия с пръстени с букви, която се отваря само с думата, която изберете. Идеи за кода, какво да скриете вътре и кога да го подарите.

@@ -3,10 +3,11 @@ import en0 from "../../assets/blogs/en/3d-printed-lithophane-from-photo.md";
 import en1 from "../../assets/blogs/en/3d-printing-in-sofia-local-service.md";
 import en2 from "../../assets/blogs/en/3d-printing-infill-density-strength.md";
 import en3 from "../../assets/blogs/en/bulgarian-euro-coin-holder-card.md";
-import en4 from "../../assets/blogs/en/custom-3d-printing-sofia-video.md";
-import en5 from "../../assets/blogs/en/how-to-smooth-pla-prints.md";
-import en6 from "../../assets/blogs/en/pla-vs-pla-plus-vs-pla-pro-vs-pln.md";
-import en7 from "../../assets/blogs/en/standstrap-3d-printed-snowboard-stopper.md";
+import en4 from "../../assets/blogs/en/cryptex-gift-secret-code.md";
+import en5 from "../../assets/blogs/en/custom-3d-printing-sofia-video.md";
+import en6 from "../../assets/blogs/en/how-to-smooth-pla-prints.md";
+import en7 from "../../assets/blogs/en/pla-vs-pla-plus-vs-pla-pro-vs-pln.md";
+import en8 from "../../assets/blogs/en/standstrap-3d-printed-snowboard-stopper.md";
 
 /** Lets scripts/preload-locale-chunks.js find this chunk in the build (dynamic imports keep every export). */
 export const CHUNK_MARKER = "blog-content:translations";
@@ -18,9 +19,10 @@ export const TRANSLATED_BLOG_CONTENT: Record<string, Record<string, string>> = {
     "3d-printing-in-sofia-local-service": en1,
     "3d-printing-infill-density-strength": en2,
     "bulgarian-euro-coin-holder-card": en3,
-    "custom-3d-printing-sofia-video": en4,
-    "how-to-smooth-pla-prints": en5,
-    "pla-vs-pla-plus-vs-pla-pro-vs-pln": en6,
-    "standstrap-3d-printed-snowboard-stopper": en7
+    "cryptex-gift-secret-code": en4,
+    "custom-3d-printing-sofia-video": en5,
+    "how-to-smooth-pla-prints": en6,
+    "pla-vs-pla-plus-vs-pla-pro-vs-pln": en7,
+    "standstrap-3d-printed-snowboard-stopper": en8
   }
 };

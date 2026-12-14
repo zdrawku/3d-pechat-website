@@ -272,5 +272,19 @@ export const BLOG_POSTS: BlogPost[] = [
     keywords: ['Bambu Lab A2L', 'Bambu Lab A1', 'Bambu Lab P1S', 'A2L срещу A1', 'A1 или P1S', 'кой 3D принтер да избера', '3D принтер за начинаещи', 'Bambu Lab България', 'AMS lite'],
     dateModified: new Date('2026-12-13')
   },
+  {
+    id: '22',
+    title: 'Криптекс: подарък с таен код, който вие сами избирате',
+    description: 'Криптекс от 3D печат: кутия с пръстени с букви, която се отваря само с думата, която изберете. Идеи за кода, какво да скриете вътре и кога да го подарите.',
+    seoTitle: 'Криптекс: подарък с таен код | 3D Печат България',
+    slug: 'kripteks-podarak-s-taen-kod',
+    route: '/blog/kripteks-podarak-s-taen-kod',
+    date: new Date('2026-12-14'),
+    imageUrl: 'assets/blogs/images/kripteks-podarak-s-taen-kod-cover.webp',
+    tags: ['Криптекс', 'Подаръци', 'Персонализирани подаръци', 'Загадки', 'PLA', '3D печат'],
+    author: '3D Печат България',
+    keywords: ['криптекс', 'кутия с код', 'кутия с парола', 'подарък с мистерия', 'таен код', 'подарък с пари', 'подарък за предложение за брак', 'криптекс подарък', 'cryptex'],
+    dateModified: new Date('2026-12-14')
+  },
   // Add more blog posts here as you create them
 ];
