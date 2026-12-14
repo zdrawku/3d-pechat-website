@@ -24,14 +24,14 @@ const translationsFile = (code) => path.join(__dirname, `../src/i18n/${code}/con
 const MAIN_PAGE_LASTMOD = {
   '/': '2026-10-31',          // phone, Viber and the „Обади се“ button removed (was 2026-10-18: hreflang, switcher)
   '/portfolio/': '2026-10-18', // hreflang → /en/portfolio/, language switcher
-  '/products/': '2026-10-29',  // bookmark creator card (hreflang → /en/products/, language switcher)
+  '/products/': '2026-12-14',  // featured product promo cards next to the bookmark creator card (was 2026-10-29: bookmark creator card)
   '/products/bookmarks/': '2026-10-29', // bookmark creator page created
   '/prices/': '2026-10-31',    // FAQ: no phone or Viber (was 2026-10-18: hreflang, switcher)
   '/contact/': '2026-10-31',   // phone and Viber removed (was 2026-10-18: hreflang, switcher)
   '/blog/': '2026-10-19',      // hreflang → the English blog /en/blog/
   '/en/': '2026-10-31',        // phone, Viber and the „Call now“ button removed (translated home page since 2026-10-19)
   '/en/portfolio/': '2026-10-19', // English version created; English gallery alt text
-  '/en/products/': '2026-10-29',  // bookmark creator card (English version created 2026-10-18)
+  '/en/products/': '2026-12-14',  // featured product promo cards (was 2026-10-29: bookmark creator card)
   '/en/products/bookmarks/': '2026-10-29', // bookmark creator page created
   '/en/prices/': '2026-10-31',    // FAQ: no phone or Viber (English version created 2026-10-18)
   '/en/contact/': '2026-10-31',   // phone and Viber removed (English version created 2026-10-18)

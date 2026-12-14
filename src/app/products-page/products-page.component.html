@@ -35,26 +35,52 @@
            above the order CTAs, where the purchase decision happens. -->
       <app-happy-customers variant="bar" class="products-trust-bar"></app-happy-customers>
 
-      <!-- Bookmark creator: the products menu's second page (a real photo of our bookmarks). -->
+      <!-- Top promos: one card per `featured` product (its card in the catalog
+           below is one click away), then the bookmark creator, the products
+           menu's second page (a real photo of our bookmarks). Side by side when
+           there is room, stacked on narrow screens. -->
       @if (!searchText) {
-        <igx-card class="bookmarks-promo" data-testid="bookmarks-promo" data-analytics-area="bookmarks_promo">
-          <img class="bookmarks-promo__image" src="assets/real-images/razdeliteli-za-knigi.webp" width="501" height="598"
-               loading="lazy" decoding="async" [alt]="'products.bookmarksPromo.imageAlt' | t" />
-          <div class="bookmarks-promo__body">
-            <igx-card-header>
-              <h2 igxCardHeaderTitle>{{ 'products.bookmarksPromo.title' | t }}</h2>
-            </igx-card-header>
-            <igx-card-content>
-              <p>{{ 'products.bookmarksPromo.text' | t }}</p>
-            </igx-card-content>
-            <igx-card-actions>
-              <a igxButton="contained" [routerLink]="'/products/bookmarks' | localizePath" data-testid="bookmarks-promo-link">
-                {{ 'products.bookmarksPromo.button' | t }}
-                <igx-icon>arrow_forward</igx-icon>
-              </a>
-            </igx-card-actions>
-          </div>
-        </igx-card>
+        <div class="top-promos">
+          @for (product of featuredProducts(); track product.linkId) {
+            <igx-card class="promo-card" data-testid="featured-promo" data-analytics-area="featured_promo">
+              <img class="promo-card__image" [src]="product.frontImage" loading="lazy" decoding="async"
+                   [alt]="'products.grid.front' | t: { name: product.name }" />
+              <div class="promo-card__body">
+                <igx-card-header>
+                  <h2 igxCardHeaderTitle [attr.lang]="product.copyLang">{{ product.name }}</h2>
+                </igx-card-header>
+                <igx-card-content>
+                  <p [attr.lang]="product.copyLang">{{ product.description }}</p>
+                </igx-card-content>
+                <igx-card-actions>
+                  <a igxButton="contained" [routerLink]="'/products' | localizePath" [fragment]="product.linkId"
+                     data-testid="featured-promo-link">
+                    {{ 'products.featuredPromo.button' | t }}
+                    <igx-icon>arrow_forward</igx-icon>
+                  </a>
+                </igx-card-actions>
+              </div>
+            </igx-card>
+          }
+          <igx-card class="promo-card bookmarks-promo" data-testid="bookmarks-promo" data-analytics-area="bookmarks_promo">
+            <img class="promo-card__image" src="assets/real-images/razdeliteli-za-knigi.webp" width="501" height="598"
+                 loading="lazy" decoding="async" [alt]="'products.bookmarksPromo.imageAlt' | t" />
+            <div class="promo-card__body">
+              <igx-card-header>
+                <h2 igxCardHeaderTitle>{{ 'products.bookmarksPromo.title' | t }}</h2>
+              </igx-card-header>
+              <igx-card-content>
+                <p>{{ 'products.bookmarksPromo.text' | t }}</p>
+              </igx-card-content>
+              <igx-card-actions>
+                <a igxButton="contained" [routerLink]="'/products/bookmarks' | localizePath" data-testid="bookmarks-promo-link">
+                  {{ 'products.bookmarksPromo.button' | t }}
+                  <igx-icon>arrow_forward</igx-icon>
+                </a>
+              </igx-card-actions>
+            </div>
+          </igx-card>
+        </div>
       }
 
       <!-- Sort + result count sit directly above the grid (moved out of the

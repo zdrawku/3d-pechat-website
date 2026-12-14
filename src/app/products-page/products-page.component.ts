@@ -54,6 +54,9 @@ export class ProductsPageComponent implements OnInit {
     return this.catalog();
   }
 
+  /** `featured` products, shown as promo cards above the catalog (in catalog order). */
+  readonly featuredProducts = computed(() => this.catalog().filter((product) => product.featured));
+
   readonly features: readonly { icon: string; title: TranslationKey; text: TranslationKey }[] = [
     { icon: '🎯', title: 'products.features.precision.title', text: 'products.features.precision.text' },
     { icon: '🎨', title: 'products.features.design.title', text: 'products.features.design.text' },

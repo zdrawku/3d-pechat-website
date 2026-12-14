@@ -72,6 +72,39 @@ describe('ProductsPageComponent', () => {
     });
   });
 
+  describe('featured product cards', () => {
+    const cards = (): HTMLElement[] =>
+      Array.from((fixture.nativeElement as HTMLElement).querySelectorAll<HTMLElement>('[data-testid="featured-promo"]'));
+    const featured = (productsData as Product[]).filter((p) => p.featured);
+
+    it('shows one Ignite card per featured product, before the bookmark creator card', () => {
+      expect(featured.length).toBeGreaterThan(0);
+      expect(cards().length).toBe(featured.length);
+      cards().forEach((card, i) => {
+        expect(card.tagName.toLowerCase()).toBe('igx-card');
+        expect(card.querySelector('[igxCardHeaderTitle]')!.textContent!.trim()).toBe(featured[i].name);
+        expect(card.querySelector('img')!.getAttribute('src')).toBe(featured[i].frontImage!);
+        expect(card.querySelector('igx-icon')).not.toBeNull();
+      });
+      const promos = Array.from((fixture.nativeElement as HTMLElement).querySelectorAll('.top-promos > igx-card'));
+      expect(promos[promos.length - 1].getAttribute('data-testid')).toBe('bookmarks-promo');
+    });
+
+    it('links the button to the product’s own card in the catalog', () => {
+      cards().forEach((card, i) => {
+        const link = card.querySelector('[data-testid="featured-promo-link"]')!;
+        expect(link.hasAttribute('igxButton')).toBeTrue();
+        expect(link.getAttribute('href')).toBe(`/products#${featured[i].linkId}`);
+      });
+    });
+
+    it('steps aside while the visitor is searching', () => {
+      component.searchText = 'монетна';
+      fixture.detectChanges();
+      expect(cards().length).toBe(0);
+    });
+  });
+
   it('sorts A-Я with Bulgarian collation regardless of browser locale', () => {
     const names = (order: string) => {
       component.setSortOrder(order);

@@ -2,11 +2,11 @@
  * Product data shape as stored in `src/data/products.json` (imported at build
  * time). This is pure data — no runtime UI state lives here.
  *
- * `featured` + `pageUrl` turn an entry into a "MAIN product": `featured` pins it
- * as a banner at the top of the catalog and surfaces it as a child item under
- * „Продукти“ in the nav drawer; `pageUrl` gives it its own page (e.g. the gift
- * box configurator at `/gift-box`) instead of the default "order via /contact"
- * prefill flow. Both are optional — a product without them behaves as before.
+ * `featured` shows the product as a promo card above the catalog on /products
+ * (next to the bookmark creator card; its button scrolls to the product's own
+ * card). `pageUrl` is meant to give a product its own page instead of the
+ * "order via /contact" prefill flow, but nothing reads it yet. Both are
+ * optional — a product without them behaves as before.
  */
 export interface Product {
   id: number;
@@ -19,7 +19,7 @@ export interface Product {
   hasOldCoins: boolean;
   hasEuroCoins: boolean;
   hasImagePadding?: boolean;
-  /** Marks a MAIN product: pinned banner on /products + child nav item. */
+  /** Promo card above the catalog on /products. */
   featured?: boolean;
   /** Own page (e.g. '/gift-box') instead of the /contact order prefill. */
   pageUrl?: string;

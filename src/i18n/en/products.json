@@ -32,6 +32,9 @@
     "button": "Design your bookmark",
     "imageAlt": "Bookmarks with a dragon picture lying on an open book"
   },
+  "featuredPromo": {
+    "button": "See the product"
+  },
   "orderMessage": "Hello, I would like to order \"{name}\". {description}",
   "grid": {
     "front": "{name} – front",
