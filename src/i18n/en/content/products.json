@@ -119,6 +119,11 @@
     "description": "A striking 3D printed heart-shaped figurine with a crowned lion and lioness — a symbol of strong love and the bond between two people. Size: 15 × 20 cm — an original gift for a loved one or a stylish decoration for the home.",
     "tags": ["gift", "figurine"]
   },
+  "starship-lampa": {
+    "name": "Starship lamp",
+    "description": "A desk lamp: the Starship rocket and its Super Heavy booster lifting off from a cloud of smoke. Switch it on and it becomes a night light for your desk.",
+    "tags": ["starship", "spacex", "super heavy", "rocket", "rocket lamp", "LED lamp kit", "Bambu lamp kit", "desk lamp", "night light", "space"]
+  },
   "sgavaema-kola-za-sglobyavane": {
     "name": "Foldable car to assemble",
     "description": "A red car printed flat, with its headlights, windows and wheels in the print. It folds along its lines and locks with small tabs into a 3D model. A fun gift and a hands-on activity for children.",

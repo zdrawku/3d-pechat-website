@@ -35,8 +35,8 @@ pending by `src/i18n/i18n.spec.ts` — see [`src/i18n/README.md`](../i18n/README
 | `hasOldCoins`    | ✅       | `true`/`false` (coin-card metadata).                                  |
 | `hasEuroCoins`   | ✅       | `true`/`false` (coin-card metadata).                                  |
 | `hasImagePadding`| –        | `true` adds padding around the image in the card.                     |
-| `featured`       | –        | **MAIN product.** `true` pins it as a banner at the top of `/products` and surfaces it as a child item under „Продукти“ in the nav drawer. |
-| `pageUrl`        | –        | Gives the product its own page (e.g. `/gift-box`) instead of the default „order via `/contact`“ prefill flow. Used with `featured` for MAIN products. |
+| `featured`       | –        | **Top product.** `true` shows it as a promo card above the catalog on `/products` (photo = `frontImage`, title and text = `name` and `description`, button scrolls to its card), next to the bookmark creator card. Keep it to one or two products. |
+| `pageUrl`        | –        | Meant to give the product its own page (e.g. `/gift-box`) instead of the default „order via `/contact`“ prefill flow. **Nothing reads it yet.** |
 | `customContent`  | –        | `{ show, title, items[] }` — an extra bulleted info tooltip on the card. |
 | `tags`           | –        | Bulgarian keywords; searchable and shown as chips (first 3, then `+N`). |
 | `links`          | –        | External references shown as icon buttons in the card's top row: `[{ label, url, icon? }]`. E.g. a MakerWorld/Printables model page. `label` is the tooltip/aria text; `icon` is an optional Material icon name (defaults to `open_in_new`). Opened in a new tab with `rel="noopener noreferrer"`. **Video convention:** if the product appears in one of our videos (`videos.json`), add `{ "label": "Виж във видеото", "url": "https://youtu.be/<id>?t=<seconds>", "icon": "play_circle" }`. |
@@ -52,8 +52,9 @@ pending by `src/i18n/i18n.spec.ts` — see [`src/i18n/README.md`](../i18n/README
 3. `npm run build` to validate (strict typing will reject a malformed entry).
 4. Review the diff and commit.
 
-For a MAIN product (like the gift box), also set `featured: true` and `pageUrl`,
-and add the matching page component/route.
+To show a product at the top of `/products`, set `featured: true` (see above).
+A product with its own page also needs the matching page component/route;
+`pageUrl` alone doesn't wire one up.
 
 ### Add a product automatically (preferred)
 

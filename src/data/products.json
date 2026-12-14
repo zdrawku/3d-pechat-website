@@ -344,14 +344,13 @@
     "dateAdded": "2026-11-16",
     "hasOldCoins": false,
     "hasEuroCoins": false,
-    "featured": true,
     "tags": ["коледен календар", "коледа", "адвент календар", "коледен кумин", "advent christmas calendar", "christmas"]
   },
   {
     "id": 20,
     "linkId": "starship-lampa",
     "name": "Starship Лампа",
-    "description": "Desk lamp: SpaceX Starship, Super Heavy booster and ship, lifting off from a smoke cloud",
+    "description": "Настолна лампа: ракетата Starship и ускорителят Super Heavy излитат от облак дим. Светва и става нощна лампа за бюрото.",
     "frontImage": "/assets/real-images/starship-lampa.webp",
     "backImage": "/assets/real-images/starship-lampa-back.webp",
     "dateAdded": "2026-12-13",
