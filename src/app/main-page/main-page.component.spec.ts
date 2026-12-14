@@ -95,17 +95,17 @@ describe('MainPageComponent', () => {
 
   // The hero, video and final-CTA actions must be real links: Googlebot only follows
   // <a href>, and a (click) handler on a <button> left the homepage with no
-  // crawlable path to /contact or /portfolio.
-  it('exposes crawlable Ignite UI links to contact and portfolio', () => {
+  // crawlable path to /contact or /products.
+  it('exposes crawlable Ignite UI links to contact and products', () => {
     const el: HTMLElement = fixture.nativeElement;
     const hrefs = (selector: string) =>
       Array.from(el.querySelectorAll<HTMLAnchorElement>(selector)).map(a => a.getAttribute('href'));
 
     expect(hrefs('a[igxButton][href]')).toEqual(
-      jasmine.arrayContaining(['/contact/', '/portfolio/'])
+      jasmine.arrayContaining(['/contact/', '/products/'])
     );
     expect(el.querySelector('.hero_cta_row a.btn_primary')?.getAttribute('href')).toBe('/contact/');
-    expect(el.querySelector('.hero_cta_row a.btn_ghost')?.getAttribute('href')).toBe('/portfolio/');
+    expect(el.querySelector('.hero_cta_row a.btn_ghost')?.getAttribute('href')).toBe('/products/');
     expect(el.querySelector('.cta-band a.cta-band__btn[href="/contact/"]')).not.toBeNull();
     // (the carousel renders its own prev/next igxButton <button>s, so scope to the CTAs)
     expect(el.querySelectorAll('.hero_cta_row button, .cta-band button').length).toBe(0);
@@ -124,7 +124,7 @@ describe('MainPageComponent', () => {
       const el: HTMLElement = fixture.nativeElement;
       expect(el.querySelector('h1.hero_title')?.textContent?.trim()).toBe('Professional custom 3D printing');
       expect(el.querySelector('.hero_cta_row a.btn_primary')?.getAttribute('href')).toBe('/en/contact/');
-      expect(el.querySelector('.hero_cta_row a.btn_ghost')?.getAttribute('href')).toBe('/en/portfolio/');
+      expect(el.querySelector('.hero_cta_row a.btn_ghost')?.getAttribute('href')).toBe('/en/products/');
       expect(el.querySelector('.hero_note')?.textContent).toContain(`Reply within ${BUSINESS.replyWithinHours} h`);
     });
 
