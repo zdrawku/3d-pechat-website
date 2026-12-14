@@ -10,14 +10,15 @@ import post7 from "../../assets/blogs/barzi-i-umni-3d-printeri.md";
 import post8 from "../../assets/blogs/infill-pri-3d-pechat-platnost-zdravina-i-filament.md";
 import post9 from "../../assets/blogs/izglazhdane-na-pla-pri-3d-printirane-raboteshti-metodi-za-gladak-finish.md";
 import post10 from "../../assets/blogs/kak-da-pechelim-ot-3d-printiraneto.md";
-import post11 from "../../assets/blogs/litofan-s-3d-printirane-kak-da-prevarnesh-snimka-v-svetesht-model.md";
-import post12 from "../../assets/blogs/monetna-karta-bulgarski-evro-moneti.md";
-import post13 from "../../assets/blogs/pla-pla-pla-pro-i-pln-razliki-i-izbor.md";
-import post14 from "../../assets/blogs/prozrachen-i-poluprozrachen-pla-filament-svetlopropuskliv-3d-pechat.md";
-import post15 from "../../assets/blogs/standstrap-3d-printiran-stoper-za-snoubord.md";
-import post16 from "../../assets/blogs/vidove-filament-za-3d-printirane-kak-da-izberete-pravilniya-material.md";
-import post17 from "../../assets/blogs/what-is-3d-printing.md";
-import post18 from "../../assets/blogs/zits-i-blobs-pri-3d-printirane-prichini-i-resheniya.md";
+import post11 from "../../assets/blogs/kripteks-podarak-s-taen-kod.md";
+import post12 from "../../assets/blogs/litofan-s-3d-printirane-kak-da-prevarnesh-snimka-v-svetesht-model.md";
+import post13 from "../../assets/blogs/monetna-karta-bulgarski-evro-moneti.md";
+import post14 from "../../assets/blogs/pla-pla-pla-pro-i-pln-razliki-i-izbor.md";
+import post15 from "../../assets/blogs/prozrachen-i-poluprozrachen-pla-filament-svetlopropuskliv-3d-pechat.md";
+import post16 from "../../assets/blogs/standstrap-3d-printiran-stoper-za-snoubord.md";
+import post17 from "../../assets/blogs/vidove-filament-za-3d-printirane-kak-da-izberete-pravilniya-material.md";
+import post18 from "../../assets/blogs/what-is-3d-printing.md";
+import post19 from "../../assets/blogs/zits-i-blobs-pri-3d-printirane-prichini-i-resheniya.md";
 
 /** Lets scripts/preload-locale-chunks.js find this chunk in the build (dynamic imports keep every export). */
 export const CHUNK_MARKER = "blog-content:bg";
@@ -34,12 +35,13 @@ export const BLOG_CONTENT: Record<string, string> = {
   "infill-pri-3d-pechat-platnost-zdravina-i-filament": post8,
   "izglazhdane-na-pla-pri-3d-printirane-raboteshti-metodi-za-gladak-finish": post9,
   "kak-da-pechelim-ot-3d-printiraneto": post10,
-  "litofan-s-3d-printirane-kak-da-prevarnesh-snimka-v-svetesht-model": post11,
-  "monetna-karta-bulgarski-evro-moneti": post12,
-  "pla-pla-pla-pro-i-pln-razliki-i-izbor": post13,
-  "prozrachen-i-poluprozrachen-pla-filament-svetlopropuskliv-3d-pechat": post14,
-  "standstrap-3d-printiran-stoper-za-snoubord": post15,
-  "vidove-filament-za-3d-printirane-kak-da-izberete-pravilniya-material": post16,
-  "what-is-3d-printing": post17,
-  "zits-i-blobs-pri-3d-printirane-prichini-i-resheniya": post18
+  "kripteks-podarak-s-taen-kod": post11,
+  "litofan-s-3d-printirane-kak-da-prevarnesh-snimka-v-svetesht-model": post12,
+  "monetna-karta-bulgarski-evro-moneti": post13,
+  "pla-pla-pla-pro-i-pln-razliki-i-izbor": post14,
+  "prozrachen-i-poluprozrachen-pla-filament-svetlopropuskliv-3d-pechat": post15,
+  "standstrap-3d-printiran-stoper-za-snoubord": post16,
+  "vidove-filament-za-3d-printirane-kak-da-izberete-pravilniya-material": post17,
+  "what-is-3d-printing": post18,
+  "zits-i-blobs-pri-3d-printirane-prichini-i-resheniya": post19
 };

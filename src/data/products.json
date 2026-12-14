@@ -441,5 +441,21 @@
     "hasOldCoins": false,
     "hasEuroCoins": false,
     "tags": ["играчка", "кола", "паяк", "кола-паяк", "подарък за дете", "хелоуин", "смешен подарък"]
+  },
+  {
+    "id": 28,
+    "linkId": "kripteks-kutiya-s-bukven-kod",
+    "name": "Криптекс – кутия с буквен код",
+    "description": "Цилиндрична кутия с въртящи се пръстени с букви – отваря се само с думата, която вие изберете. Кодът се задава преди печата, а вътре се побират навита бележка, банкнота или пръстен.",
+    "frontImage": "/assets/real-images/kripteks-kutiya-s-bukven-kod.webp",
+    "backImage": "/assets/real-images/kripteks-kutiya-s-bukven-kod-back.webp",
+    "dateAdded": "2026-12-14",
+    "hasOldCoins": false,
+    "hasEuroCoins": false,
+    "readMore": {
+      "label": "Криптекс: подарък с таен код, който вие сами избирате",
+      "url": "/blog/kripteks-podarak-s-taen-kod"
+    },
+    "tags": ["криптекс", "кутия с код", "кутия с парола", "таен код", "подарък с мистерия", "пъзел", "загадка", "подарък с пари", "предложение за брак"]
   }
 ]

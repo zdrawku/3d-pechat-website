@@ -158,5 +158,11 @@
     "name": "Spider car",
     "description": "Black spider legs with a chassis that a red toy car clips onto — a scary and funny toy for children who love cars.",
     "tags": ["toy", "car", "spider", "spider car", "gift for a child", "Halloween", "funny gift"]
+  },
+  "kripteks-kutiya-s-bukven-kod": {
+    "name": "Cryptex – a box with a letter code",
+    "description": "A cylindrical box with rotating letter rings – it opens only with the word you choose. The code is set before printing, and inside there is room for a rolled-up note, a banknote or a ring.",
+    "tags": ["cryptex", "code box", "password box", "secret code", "mystery gift", "puzzle", "riddle", "cash gift", "marriage proposal"],
+    "readMore": "3D Printed Cryptex Gift: Choose Your Own Secret Code"
   }
 }
