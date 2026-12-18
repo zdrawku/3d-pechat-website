@@ -109,17 +109,17 @@ test('flow names are plain file names, and only those are carried over', () => {
 
 test('facts check: product and request numbers pass, invented numbers and never-claims fail', () => {
   const sources = [coin.name, coin.description, 'покажи поръчката в 3 лесни стъпки'];
-  assert.deepStrictEqual(lib.factsCheck(['Гнезда за 2 €, 1 € и 50 евроцента', 'Отпечатан на 3D принтер в София', 'От 0,80 € на 10 г', '3 лесни стъпки'], { facts: business.facts, sources }), []);
+  assert.deepStrictEqual(lib.factsCheck(['Гнезда за 2 €, 1 € и 50 евроцента', 'Отпечатан на 3D принтер в София', 'От 1,80 € на 10 г', '3 лесни стъпки'], { facts: business.facts, sources }), []);
   // A number the facts do contain ("2 часа" — 2 is in "2 евро") can't be
   // caught this way; that is why the agent rereads every line.
   const problems = lib.factsCheck([
     'Готово за 48 часа',
     'Печатаме и със смола',
-    'Само 5 лв!',
+    'Само 6 лв!',
     'Издаваме фактури',
     'Готови в същия ден',
   ], { facts: business.facts, sources });
-  assert.strictEqual(problems.length, 6, problems.join('\n')); // "5 лв" trips both the number and the currency
+  assert.strictEqual(problems.length, 6, problems.join('\n')); // "6 лв" trips both the number and the currency
   assert.deepStrictEqual(lib.factsCheck(['Не издаваме фактури'], { facts: business.facts }), []);
 });
 

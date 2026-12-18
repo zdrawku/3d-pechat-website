@@ -28,6 +28,12 @@ describe('business data', () => {
       expect(facts).withContext(`price ${price}`).toContain(bg(price));
     }
     expect(facts).toContain(`Минималната стойност на поръчка е ${BUSINESS.pricing.minimumOrder} €`);
+    const { modelling } = BUSINESS.pricing;
+    expect(facts).toContain(`${modelling.hours} часа работа по ${modelling.hourlyRate} € на час`);
+    expect(facts).toContain(`${modelling.figure} € със STL файл, право на търговска употреба и ${modelling.revisionRounds} кръга корекции`);
+    expect(facts).toContain(`${modelling.figureExclusive} € с изключителност`);
+    expect(facts).toContain(`фигурка около ${modelling.figureGrams} г`);
+    expect(facts).toContain(`мостра – ${modelling.samplePrint} €, серия – около ${modelling.seriesPrintPerPiece} € на брой`);
     expect(facts).toContain(`малки детайли – ${BUSINESS.leadTimeWorkingDays.small} работни дни`);
     expect(facts).toContain(`малки серии – ${BUSINESS.leadTimeWorkingDays.largeOrSeries} работни дни`);
     expect(facts).toContain(`${BUSINESS.rushSurchargePercent}% надценка`);

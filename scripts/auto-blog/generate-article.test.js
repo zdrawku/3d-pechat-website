@@ -20,10 +20,10 @@ test('the article prompt lists everything the article must never claim', () => {
   }
 });
 
-test('business facts state FDM-only printing and the 3 € minimum order', () => {
+test('business facts state FDM-only printing and the minimum order', () => {
   assert.deepEqual(business.technologies, ['FDM']);
   assert.ok(business.facts.some((f) => f.includes('само по FDM')));
-  assert.ok(business.facts.some((f) => f.includes('3 €')));
+  assert.ok(business.facts.some((f) => f.includes(`${business.pricing.minimumOrder} €`)));
 });
 
 test('the article prompt asks for euro only, never leva', () => {

@@ -2,9 +2,9 @@ import { test, expect } from '@playwright/test';
 
 /**
  * Prices calculator coverage. The calculation is
- *   total = max((grams / 10) * pricePerTenGrams, 3.00) for a non-empty order
+ *   total = max((grams / 10) * pricePerTenGrams, 15.00) for a non-empty order
  * (see prices-page.component.ts totalPrice getter). Tier rates:
- *   single-basic 0.80, multi-basic 1.00, single-complex 1.25, multi-complex 1.50.
+ *   single-basic 1.80, multi-basic 2.20, single-complex 2.80, multi-complex 3.40.
  */
 test.describe('prices calculator', () => {
   test.beforeEach(async ({ page }) => {
@@ -29,30 +29,30 @@ test.describe('prices calculator', () => {
   }
 
   test('computes total for grams × selected tier', async ({ page }) => {
-    // 100g / 10 * 0.80 = 8.00
+    // 100g / 10 * 1.80 = 18.00
     await page.getByTestId('calc-grams').fill('100');
     await selectTier(page, 'single-basic');
-    await expect(page.getByTestId('calc-total')).toHaveText(/8\.00\s*€/);
+    await expect(page.getByTestId('calc-total')).toHaveText(/18\.00\s*€/);
 
-    // Switch tier only → 100g / 10 * 1.50 = 15.00
+    // Switch tier only → 100g / 10 * 3.40 = 34.00
     await selectTier(page, 'multi-complex');
-    await expect(page.getByTestId('calc-total')).toHaveText(/15\.00\s*€/);
+    await expect(page.getByTestId('calc-total')).toHaveText(/34\.00\s*€/);
 
-    // Change grams → 250g / 10 * 1.50 = 37.50
+    // Change grams → 250g / 10 * 3.40 = 85.00
     await page.getByTestId('calc-grams').fill('250');
-    await expect(page.getByTestId('calc-total')).toHaveText(/37\.50\s*€/);
+    await expect(page.getByTestId('calc-total')).toHaveText(/85\.00\s*€/);
   });
 
-  test('charges the 3 € minimum for small orders', async ({ page }) => {
-    // 10g / 10 * 0.80 = 0.80 → below the minimum, so 3.00 is charged
+  test('charges the 15 € minimum for small orders', async ({ page }) => {
+    // 10g / 10 * 1.80 = 1.80 → below the minimum, so 15.00 is charged
     await page.getByTestId('calc-grams').fill('10');
     await selectTier(page, 'single-basic');
-    await expect(page.getByTestId('calc-total')).toHaveText(/3\.00\s*€/);
+    await expect(page.getByTestId('calc-total')).toHaveText(/15\.00\s*€/);
     await expect(page.getByTestId('calc-minimum')).toBeVisible();
 
-    // 50g / 10 * 0.80 = 4.00 → above the minimum, notice disappears
-    await page.getByTestId('calc-grams').fill('50');
-    await expect(page.getByTestId('calc-total')).toHaveText(/4\.00\s*€/);
+    // 100g / 10 * 1.80 = 18.00 → above the minimum, notice disappears
+    await page.getByTestId('calc-grams').fill('100');
+    await expect(page.getByTestId('calc-total')).toHaveText(/18\.00\s*€/);
     await expect(page.getByTestId('calc-minimum')).toHaveCount(0);
   });
 
@@ -66,13 +66,13 @@ test.describe('prices calculator', () => {
     page,
   }) => {
     await page.getByTestId('calc-grams').fill('150');
-    await selectTier(page, 'multi-basic'); // 1.00 → 15.00
+    await selectTier(page, 'multi-basic'); // 2.20 → 33.00
 
     await page.getByTestId('calc-order-btn').click();
 
     await expect(page).toHaveURL(/\/contact\/?$/);
     const message = page.locator('textarea[name="message"]');
     await expect(message).toHaveValue(/150г/);
-    await expect(message).toHaveValue(/15\.00/);
+    await expect(message).toHaveValue(/33\.00/);
   });
 });

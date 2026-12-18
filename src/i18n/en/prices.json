@@ -4,10 +4,11 @@
   "subtitle": "Calculated by weight — you pay exactly for the material and work that go into your part.",
   "featured": "Most popular",
   "unit": "€ / 10 g",
+  "indicative": "All prices are estimates. Only the amount in our written quote is binding.",
   "tiers": {
     "singleBasic": { "name": "Single colour (Basic)", "description": "Standard printing, no complex post-processing." },
     "multiBasic": { "name": "Multicolour (Basic)", "description": "Several colours, no complex post-processing." },
-    "singleComplex": { "name": "Single colour (+ Labour)", "description": "Complex models that need their supports cleaned off." },
+    "singleComplex": { "name": "Single colour (+ Labour)", "description": "Figurines and complex models with fine layers or supports to clean off." },
     "multiComplex": { "name": "Multicolour (+ Labour)", "description": "Complex multicolour models that need more attention." }
   },
   "calculator": {
@@ -17,12 +18,35 @@
     "tier": "Tier",
     "tierOption": "€{price} ({name})",
     "amount": "€{amount}",
-    "total": "total price",
+    "total": "estimate",
     "example": "{grams} g / 10 × €{price} = €{result} — an estimate; the final price is confirmed when you order.",
     "minimumApplies": "Below the minimum order value – we charge €{minimum}.",
-    "minimumRule": "Minimum order value: €{minimum}.",
-    "order": "Order at this price",
+    "minimumRule": "Minimum order value: €{minimum}. It doesn't apply to ready-made products from the catalogue.",
+    "order": "Order with this estimate",
     "orderMessage": "Hello, I'd like to order 3D printing: {grams} g, {tier} (~€{total})."
+  },
+  "model": {
+    "heading": "Price of the model",
+    "note": "No 3D model yet? We make one from a photo, a sketch or an idea. The model and the printing are paid for separately.",
+    "about": "about",
+    "perModel": "€ / model",
+    "perPiece": "€ / piece",
+    "cards": {
+      "figure": { "name": "Figurine or character", "description": "The STL file, the right to use it commercially and {rounds} rounds of changes." },
+      "exclusive": { "name": "Exclusive", "description": "The same, but we don't sell the model to anyone else or publish it." },
+      "sample": { "name": "Sample", "description": "One printed piece of the model, before you decide on a batch." },
+      "series": { "name": "Batch", "description": "Printing more pieces of the same figurine." }
+    },
+    "basis": "A model takes about {hours} hours of work at €{rate} per hour. A simpler or more complex model costs according to the time it takes.",
+    "printNote": "The sample and batch prices are for a figurine of about {grams} g. For any other weight, use the calculator.",
+    "rights": {
+      "heading": "Before commercial use",
+      "source": { "title": "Whose picture is it?", "text": "If we work from a photo or a drawing, you confirm in writing that the design is yours or that you have permission. Without that we don't grant commercial rights." },
+      "grant": { "title": "What you get", "text": "Written permission to use the model commercially. With exclusivity we also agree in writing not to sell or publish it." },
+      "limits": { "title": "What we don't promise", "text": "We don't transfer copyright. We make some models with code and AI tools, so the protection of the shape itself may be weak. For a large batch, ask a lawyer." },
+      "termsLink": "Your files and rights in the Terms of Use"
+    },
+    "cta": "Ask for a model quote"
   },
   "colors": {
     "heading": "Available colours",

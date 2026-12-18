@@ -32,6 +32,11 @@
     </div>
   </div>
 
+  <p class="prices-indicative" data-testid="prices-indicative">
+    <igx-icon aria-hidden="true">info</igx-icon>
+    {{ 'prices.indicative' | t }}
+  </p>
+
   <!-- Calculator -->
   <div class="calculator-wrap">
     <div class="calculator-card">
@@ -101,6 +106,64 @@
       </div>
     </div>
   </div>
+
+  <!-- Price of a custom 3D model: amounts from business.json `pricing.modelling` -->
+  <section class="model-block" id="model" aria-labelledby="model-title" data-testid="model-price">
+    <h2 class="section-heading" id="model-title">{{ 'prices.model.heading' | t }}</h2>
+    <p class="section-note">{{ 'prices.model.note' | t }}</p>
+
+    <div class="tiers-grid model-grid">
+      @for (item of modelPrices; track item.id) {
+        <igx-card class="tier-card" [class]="item.colorClass" [attr.data-testid]="'model-price-' + item.id">
+          <igx-card-header class="tier-card_head">
+            <igx-avatar class="tier-icon" [icon]="item.icon" shape="rounded" size="small" [attr.aria-hidden]="true"></igx-avatar>
+            <h3 igxCardHeaderTitle class="tier-name">{{ item.name | t }}</h3>
+          </igx-card-header>
+          <igx-card-content class="tier-card_body">
+            <div class="tier-price">
+              @if (item.approximate) {
+                <span class="tier-price-unit">{{ 'prices.model.about' | t }}</span>
+              }
+              <span class="tier-price-num">{{ item.amount }}</span>
+              <span class="tier-price-unit">{{ item.unit | t }}</span>
+            </div>
+            <p>{{ item.description | t: item.params }}</p>
+          </igx-card-content>
+          <div class="sla-sweep" aria-hidden="true"></div>
+        </igx-card>
+      }
+    </div>
+
+    <div class="model-notes">
+      <p><strong>{{ 'prices.indicative' | t }}</strong></p>
+      <p>{{ 'prices.model.basis' | t: modelBasis }}</p>
+      <p>{{ 'prices.model.printNote' | t: modelBasis }}</p>
+    </div>
+
+    <igx-card class="rights-card" data-testid="model-rights">
+      <igx-card-header class="tier-card_head">
+        <igx-avatar class="rights-icon" icon="gavel" shape="rounded" size="small" [attr.aria-hidden]="true"></igx-avatar>
+        <h3 igxCardHeaderTitle class="tier-name">{{ 'prices.model.rights.heading' | t }}</h3>
+      </igx-card-header>
+      <igx-card-content class="rights-card_body">
+        <ul class="rights-list">
+          @for (point of modelRights; track point.id) {
+            <li class="rights-point">
+              <igx-icon aria-hidden="true">{{ point.icon }}</igx-icon>
+              <div>
+                <h4 class="rights-point_title">{{ point.title | t }}</h4>
+                <p class="rights-point_text">{{ point.text | t }}</p>
+              </div>
+            </li>
+          }
+        </ul>
+        <div class="rights-actions">
+          <a igxButton="contained" class="rights-btn rights-btn--quote" [routerLink]="'/contact' | localizePath" data-testid="model-quote-btn">{{ 'prices.model.cta' | t }}</a>
+          <a igxButton="outlined" class="rights-btn rights-btn--terms" [routerLink]="'/terms' | localizePath" fragment="files">{{ 'prices.model.rights.termsLink' | t }}</a>
+        </div>
+      </igx-card-content>
+    </igx-card>
+  </section>
 
   <!-- Color Swatches -->
   <div class="section-block swatches-block">

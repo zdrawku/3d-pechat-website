@@ -890,6 +890,8 @@ contains:
 | O3 (owner) | Invented examples in „3D принтиране в София“ | **Removed** the „реални бизнеси“ section: the architecture-studio and electronics-startup stories. The price-per-gram calculation stays, reworded as an explicit hypothetical („Колко струва малка серия? Примерно изчисление“) | 2026-10-17 |
 | O4 (owner) | StandStrap press pitch | Confirmed as written (the owner snowboards) | 2026-10-17 |
 | A10 (agent) | Page titles | Unchanged („… \| 3D Печат България“ via `titleBrand`); only the entity name is „3dpechat“ | 2026-10-17 |
+| A2b | 3D modeling prices (replaces „no figure“ in A2) | **Owner:** publish guide prices in a „Цена на модела“ section on `/prices/`: 120 € for a figurine, 200 € exclusive, sample 15 €, batch about 4 € per piece; commercial rights only after written confirmation of the design's origin, no transfer of copyright. Source: `pricing.modelling` and `facts` in `business.json` | 2026-12-17 |
+| D4c | Print prices (replace D4a) | **Owner:** the calculator was too cheap next to the model section; align it. Tiers 0.80 / 1.00 / 1.25 / 1.50 → 1.80 / 2.20 / 2.80 / 3.40 € per 10 g, minimum order 3 → 15 € (not for catalogue products). Derived (agent) from sample 15 € and batch about 4 € per piece for a 14 g figurine on the „+ Труд“ tier. All prices are marked as indicative; only the written quote binds | 2026-12-17 |
 
 ## Monitoring log
 

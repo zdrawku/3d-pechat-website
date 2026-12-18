@@ -1,6 +1,7 @@
 @use "igniteui-angular/theming" as *;
 @use '../sla-hover' as sla;
 @use '../info-card';
+@use '../button-tones' as *;
 
 :host {
   display: block;
@@ -134,6 +135,25 @@
   font-size: rem(12px);
   color: var(--ig-gray-700);
   font-weight: 600;
+}
+
+// The same sentence again, in bold, in the „Цена на модела“ notes.
+.prices-indicative {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: rem(6px);
+  margin: rem(20px) 0 0;
+  font-size: rem(13.6px);
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ig-gray-800);
+  --ig-icon-size: #{rem(18px)};
+
+  igx-icon {
+    flex-shrink: 0;
+    color: var(--accent-on-tint);
+  }
 }
 
 // ===================== CALCULATOR =====================
@@ -344,6 +364,112 @@
       transform: translateX(rem(2px));
     }
   }
+}
+
+// ===================== PRICE OF THE MODEL =====================
+// The four price cards reuse .tiers-grid / .tier-card above.
+.model-block {
+  margin-top: rem(56px);
+  // Clears the sticky header when the page opens at /prices/#model.
+  scroll-margin-top: rem(96px);
+}
+
+.model-grid {
+  margin-top: 0;
+}
+
+.model-notes {
+  display: grid;
+  gap: rem(6px);
+  max-width: 76ch;
+  margin: rem(20px) auto 0;
+  text-align: center;
+  color: var(--ig-gray-700);
+
+  p {
+    margin: 0;
+    font-size: rem(13.6px);
+    line-height: 1.6;
+  }
+}
+
+.rights-card {
+  margin-top: rem(24px);
+  background: var(--bg-card);
+  border: rem(1px) solid var(--ig-gray-300);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.rights-icon {
+  @include info-card.icon(secondary, $tint: 16%);
+}
+
+.rights-card_body {
+  @include info-card.body($gap: rem(20px));
+}
+
+.rights-list {
+  display: grid;
+  // Intrinsic responsive (3 → 1), no breakpoints.
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, rem(280px)), 1fr));
+  gap: rem(20px);
+  padding: 0;
+  list-style: none;
+}
+
+.rights-point {
+  display: flex;
+  align-items: flex-start;
+  gap: rem(10px);
+
+  igx-icon {
+    --ig-icon-size: #{rem(20px)};
+    flex-shrink: 0;
+    color: var(--accent-teal-on-tint);
+  }
+}
+
+.rights-point_title {
+  margin: 0 0 rem(4px);
+  font-size: rem(14.4px);
+  line-height: 1.4;
+  font-weight: 700;
+  color: var(--ig-gray-900);
+}
+
+.rights-point_text {
+  margin: 0;
+  font-size: rem(13.6px);
+  line-height: 1.5;
+  color: var(--ig-gray-800);
+}
+
+.rights-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: rem(12px);
+}
+
+.rights-btn {
+  height: max-content;
+  max-width: 100%;
+  padding: rem(12px) rem(24px);
+  border-radius: var(--radius-pill);
+  font-size: rem(13.6px);
+  font-weight: 700;
+  text-align: center;
+  // Ignite buttons don't wrap; the long Bulgarian labels must on a 320px screen.
+  white-space: normal;
+}
+
+.rights-btn--quote {
+  @include primary-contained-button;
+}
+
+.rights-btn--terms {
+  @include teal-outlined-button;
 }
 
 // ===================== COLOR SWATCHES =====================
