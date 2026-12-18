@@ -32,12 +32,12 @@ To show the differences more clearly, we've put together a comparison of a **3D 
 
 ## How much does a small batch cost? A worked example
 
-The price is calculated by weight: our [price list](/en/prices/) runs from €0.80 to €1.50 per 10 g, depending on the tier. Say you need 10 desk organisers, each weighing about 80 g:
+The price is calculated by weight: our [price list](/en/prices/) runs from €1.80 to €3.40 per 10 g, depending on the tier. Say you need 10 desk organisers, each weighing about 80 g:
 
 | Option | Price per piece | 10 pieces |
 | --- | --- | --- |
-| Single colour, basic (€0.80 / 10 g) | 80 g ÷ 10 × €0.80 = €6.40 | €64.00 |
-| Single colour, complex model with support removal (€1.25 / 10 g) | 80 g ÷ 10 × €1.25 = €10.00 | €100.00 |
+| Single colour, basic (€1.80 / 10 g) | 80 g ÷ 10 × €1.80 = €14.40 | €144.00 |
+| Single colour, complex model with support removal (€2.80 / 10 g) | 80 g ÷ 10 × €2.80 = €22.40 | €224.00 |
 
 That way you know your budget before you order, and you can check it yourself in the [price calculator](/en/prices/). These prices are estimates; the final price is confirmed when you order.
 
@@ -48,7 +48,7 @@ That way you know your budget before you order, and you can check it yourself in
 
 ### How much does 3D printing cost in Sofia?
 
-The price depends on the part's weight and the tier: from €0.80 to €1.50 per 10 g, with a minimum order value of €3. You can work it out yourself with the calculator on our [prices page](/en/prices/).
+The price depends on the part's weight and the tier: roughly from €1.80 to €3.40 per 10 g, with a minimum order value of €15. You can work it out yourself with the calculator on our [prices page](/en/prices/).
 
 ### How quickly will I get a reply and my order?
 

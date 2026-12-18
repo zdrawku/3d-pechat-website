@@ -26,14 +26,14 @@ const MAIN_PAGE_LASTMOD = {
   '/portfolio/': '2026-10-18', // hreflang → /en/portfolio/, language switcher
   '/products/': '2026-12-14',  // featured product promo cards next to the bookmark creator card (was 2026-10-29: bookmark creator card)
   '/products/bookmarks/': '2026-10-29', // bookmark creator page created
-  '/prices/': '2026-10-31',    // FAQ: no phone or Viber (was 2026-10-18: hreflang, switcher)
+  '/prices/': '2026-12-17',    // „Цена на модела“ section (was 2026-10-31: FAQ without phone or Viber)
   '/contact/': '2026-10-31',   // phone and Viber removed (was 2026-10-18: hreflang, switcher)
   '/blog/': '2026-10-19',      // hreflang → the English blog /en/blog/
   '/en/': '2026-10-31',        // phone, Viber and the „Call now“ button removed (translated home page since 2026-10-19)
   '/en/portfolio/': '2026-10-19', // English version created; English gallery alt text
   '/en/products/': '2026-12-14',  // featured product promo cards (was 2026-10-29: bookmark creator card)
   '/en/products/bookmarks/': '2026-10-29', // bookmark creator page created
-  '/en/prices/': '2026-10-31',    // FAQ: no phone or Viber (English version created 2026-10-18)
+  '/en/prices/': '2026-12-17',    // "Price of the model" section (was 2026-10-31: FAQ without phone or Viber)
   '/en/contact/': '2026-10-31',   // phone and Viber removed (English version created 2026-10-18)
   '/en/blog/': '2026-10-19',      // English blog created (8 translated posts)
   '/privacy/': '2026-10-31',      // phone and Viber removed; created 2026-10-20 (src/legal/, LEGAL_DOCS in legal-page/legal-docs.ts)

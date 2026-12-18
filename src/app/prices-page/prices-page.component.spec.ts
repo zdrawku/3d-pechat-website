@@ -6,7 +6,7 @@ import { IGX_CARD_DIRECTIVES, IgxAvatarComponent, IgxIconComponent, IGX_INPUT_GR
 import { PricesPageComponent } from './prices-page.component';
 import { FAQ, faqFor } from '../shared/faq/faq.component';
 import business from '../../data/business.json';
-import { Router } from '@angular/router';
+import { Router, provideRouter } from '@angular/router';
 import { I18nService } from '../i18n/i18n.service';
 import { AnalyticsService } from '../services/analytics.service';
 
@@ -16,7 +16,8 @@ describe('PricesPageComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [PricesPageComponent, NoopAnimationsModule, FormsModule, ReactiveFormsModule, IGX_CARD_DIRECTIVES, IgxAvatarComponent, IgxIconComponent, IGX_INPUT_GROUP_DIRECTIVES, IGX_SELECT_DIRECTIVES]
+      imports: [PricesPageComponent, NoopAnimationsModule, FormsModule, ReactiveFormsModule, IGX_CARD_DIRECTIVES, IgxAvatarComponent, IgxIconComponent, IGX_INPUT_GROUP_DIRECTIVES, IGX_SELECT_DIRECTIVES],
+      providers: [provideRouter([])]
     })
     .compileComponents();
 
@@ -42,7 +43,7 @@ describe('PricesPageComponent', () => {
   // Info cards (src/app/_info-card.scss, AI_INSTRUCTIONS.md § Info cards): icon
   // and tier name in the igx-card-header, price and description in the content.
   it('builds the tier cards as Ignite UI info cards', () => {
-    const cards = Array.from((fixture.nativeElement as HTMLElement).querySelectorAll('.tiers-grid igx-card'));
+    const cards = Array.from((fixture.nativeElement as HTMLElement).querySelectorAll('.tiers-grid:not(.model-grid) igx-card'));
     expect(cards.length).toBe(component.tiers.length);
     cards.forEach((card, i) => {
       const tier = component.tiers[i];
@@ -58,23 +59,23 @@ describe('PricesPageComponent', () => {
   describe('minimum order', () => {
     const el = (): HTMLElement => fixture.nativeElement;
 
-    it('charges the 3 € minimum when the weight price is below it', () => {
+    it('charges the minimum order when the weight price is below it', () => {
       component.selectTier('single-basic');
-      component.grams = 10; // 10 g / 10 × 0.80 € = 0.80 €
+      component.grams = 10; // 10 g / 10 × 1.80 € = 1.80 €
       fixture.detectChanges();
 
-      expect(component.weightPrice).toBeCloseTo(0.8, 5);
-      expect(component.totalPrice).toBe('3.00');
+      expect(component.weightPrice).toBeCloseTo(1.8, 5);
+      expect(component.totalPrice).toBe('15.00');
       expect(el().querySelector('[data-testid="calc-minimum"]')).withContext('minimum notice').not.toBeNull();
       expect(el().querySelector('[data-testid="calc-minimum"] igx-icon')).withContext('Ignite icon').not.toBeNull();
     });
 
     it('uses the weight price once it reaches the minimum', () => {
       component.selectTier('single-basic');
-      component.grams = 100; // 8.00 €
+      component.grams = 100; // 18.00 €
       fixture.detectChanges();
 
-      expect(component.totalPrice).toBe('8.00');
+      expect(component.totalPrice).toBe('18.00');
       expect(el().querySelector('[data-testid="calc-minimum"]')).toBeNull();
     });
 
@@ -86,7 +87,7 @@ describe('PricesPageComponent', () => {
     });
 
     it('always states the minimum order value', () => {
-      expect(el().querySelector('[data-testid="calc-minimum-rule"]')?.textContent).toContain('3.00 €');
+      expect(el().querySelector('[data-testid="calc-minimum-rule"]')?.textContent).toContain('15.00 €');
     });
 
     it('matches the minimum order in business.json (the source for all copy)', () => {
@@ -97,6 +98,54 @@ describe('PricesPageComponent', () => {
 
   it('prices its tiers exactly as business.json does', () => {
     expect(component.tiers.map(t => t.pricePerTenGrams)).toEqual(business.pricing.perTenGrams);
+  });
+
+  describe('price of the model', () => {
+    const { modelling } = business.pricing;
+    const section = (): HTMLElement => fixture.nativeElement.querySelector('[data-testid="model-price"]');
+
+    it('shows the four amounts from business.json as Ignite UI info cards', () => {
+      const cards = Array.from(section().querySelectorAll('.model-grid igx-card'));
+      expect(cards.map(card => card.querySelector('igx-card-content .tier-price-num')?.textContent?.trim())).toEqual(
+        [modelling.figure, modelling.figureExclusive, modelling.samplePrint, modelling.seriesPrintPerPiece].map(String));
+      cards.forEach((card, i) => {
+        const item = component.modelPrices[i];
+        expect(card.querySelector('igx-card-header igx-avatar igx-icon')?.textContent?.trim()).withContext(item.id).toBe(item.icon);
+        expect(card.querySelector('igx-card-header [igxCardHeaderTitle]')?.textContent?.trim().length).withContext(item.id).toBeGreaterThan(0);
+      });
+    });
+
+    it('says what the price is based on and leaves no unfilled {placeholder}', () => {
+      expect(section().textContent).toContain(`${modelling.hours} часа работа по ${modelling.hourlyRate} € на час`);
+      expect(section().textContent).not.toMatch(/\{\w+\}/);
+    });
+
+    // One figurine costs the sample price and a batch comes to about the batch
+    // price per piece — the section and the calculator must not disagree.
+    it('agrees with the calculator on the sample and the batch', () => {
+      component.selectTier('single-complex');
+      component.grams = modelling.figureGrams;
+      expect(Number(component.totalPrice)).toBe(modelling.samplePrint);
+
+      const pieces = 12;
+      component.grams = modelling.figureGrams * pieces;
+      expect(Math.round(Number(component.totalPrice) / pieces)).toBe(modelling.seriesPrintPerPiece);
+    });
+
+    it('says twice that the prices are only indicative: under the tiers and in the section', () => {
+      const text = 'Всички цени са ориентировъчни.';
+      expect(fixture.nativeElement.querySelector('[data-testid="prices-indicative"]')?.textContent).toContain(text);
+      expect(section().querySelector('.model-notes')?.textContent).toContain(text);
+    });
+
+    it('states the rights in an Ignite UI card, with links to the quote form and the terms', () => {
+      const card = section().querySelector('igx-card[data-testid="model-rights"]');
+      expect(card?.querySelectorAll('.rights-point igx-icon').length).toBe(component.modelRights.length);
+      expect(card?.textContent).toContain('Не прехвърляме авторски права');
+      const links = Array.from(card?.querySelectorAll('a[igxButton]') ?? []).map(a => a.getAttribute('href'));
+      expect(links[0]).toMatch(/^\/contact\/?$/);
+      expect(links[1]).toMatch(/^\/terms\/?#files$/);
+    });
   });
 
   describe('FAQ', () => {
@@ -131,7 +180,14 @@ describe('PricesPageComponent', () => {
       const el: HTMLElement = fixture.nativeElement;
       expect(el.querySelector('[data-testid="calc-total"]')?.textContent?.trim()).toBe(`€${component.totalPrice}`);
       expect(el.querySelector('[data-testid="calc-minimum-rule"]')?.textContent?.trim())
-        .toBe(`Minimum order value: €${business.pricing.minimumOrder.toFixed(2)}.`);
+        .toContain(`Minimum order value: €${business.pricing.minimumOrder.toFixed(2)}.`);
+    });
+
+    it('shows the model prices in English with the same amounts', () => {
+      const section: HTMLElement = fixture.nativeElement.querySelector('[data-testid="model-price"]');
+      expect(section.textContent).toContain('Price of the model');
+      expect(section.textContent).toContain(`at €${business.pricing.modelling.hourlyRate} per hour`);
+      expect(section.querySelector('[data-testid="model-quote-btn"]')?.getAttribute('href')).toMatch(/^\/en\/contact\/?$/);
     });
 
     it('mirrors the English FAQ as FAQPage structured data', () => {

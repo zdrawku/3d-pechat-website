@@ -8,7 +8,19 @@
           <igx-card-content class="faq-card__body">
             <span class="faq-card__icon"><igx-icon aria-hidden="true">{{ item.icon }}</igx-icon></span>
             <div class="faq-card__text">
-              <h3 class="faq-card__question">{{ item.question }}</h3>
+              <!-- „#“ link (design variant B): outside the <h3>, so the heading
+                   text in the prerendered HTML stays the bare question. -->
+              <div class="faq-card__head">
+                <h3 class="faq-card__question">{{ item.question }}</h3>
+                <button igxIconButton="flat" type="button" class="faq-card__anchor"
+                  [class.is-copied]="copiedId() === item.id"
+                  [attr.aria-label]="(copiedId() === item.id ? 'faq.copied' : 'faq.copyLink') | t"
+                  [igxTooltipTarget]="anchorTip" (click)="copyLink(item.id)"
+                  [attr.data-testid]="'faq-link-' + item.id">
+                  <igx-icon aria-hidden="true">{{ copiedId() === item.id ? 'check' : 'tag' }}</igx-icon>
+                </button>
+                <div #anchorTip="tooltip" igxTooltip>{{ (copiedId() === item.id ? 'faq.copied' : 'faq.copyLink') | t }}</div>
+              </div>
               <p class="faq-card__answer">{{ item.answer }}</p>
             </div>
           </igx-card-content>

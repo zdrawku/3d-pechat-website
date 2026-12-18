@@ -1,7 +1,7 @@
 {
   "price": {
     "question": "How much does 3D printing cost?",
-    "answer": "The price is calculated by weight: from €0.80 to €1.50 per 10 g depending on the tier, and the minimum order value is €3. You can see an estimate straight away in the calculator on this page."
+    "answer": "The price is calculated by weight: roughly from €1.80 to €3.40 per 10 g depending on the tier, and the minimum order value is €15. You can see an estimate straight away in the calculator on this page. Only the price in the quote is binding."
   },
   "lead-time": {
     "question": "How long does an order take?",
@@ -9,7 +9,7 @@
   },
   "no-model": {
     "question": "Do I need a ready 3D model?",
-    "answer": "No. An order can start from a ready 3D model, a sketch, a photo or an idea. The initial quote is free; the price of modelling depends on its complexity – the time the modelling takes – and you learn it from the quote before we start."
+    "answer": "No. An order can start from a ready 3D model, a sketch, a photo or an idea. The initial quote is free; the price of modelling depends on its complexity – the time the modelling takes – and you learn it from the quote before we start. For a guide price for a figurine, see \"Price of the model\" on this page."
   },
   "files": {
     "question": "Which files do you accept?",

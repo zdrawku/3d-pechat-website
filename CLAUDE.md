@@ -98,7 +98,8 @@ source; never duplicate or hand-write it elsewhere. The full plan is
    descriptions, FAQ, llms.txt) may state only what its `facts` say and never
    what `neverClaim` lists. In short: **FDM only, PLA stocked (other materials
    bought per order), no SLA/SLS/scanning, no same-day promises, no invoices, no
-   fixed modeling prices (the offer is free; modeling is priced by complexity).**
+   modeling prices beyond the guide ones in `pricing.modelling` (the offer is
+   free; modeling is priced by complexity), no transfer of copyright.**
    Never invent a price, time or size. Generated from it:
    - the `LocalBusiness` JSON-LD and `og:site_name` in `index.html`/`404.html`
      (`scripts/generate-business-schema.js`, run in prebuild). **Never hand-edit

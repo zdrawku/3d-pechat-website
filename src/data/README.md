@@ -176,7 +176,8 @@ It's the reason AI assistants and search engines see one consistent business
 - **`titleBrand`:** the suffix in page `<title>`s („… | 3D Печат България“).
   It's separate from `name` so a rename doesn't rewrite every title.
 - **`technologies`, `services`:** what we actually do (FDM only).
-- **Structured numbers:** `pricing` (`perTenGrams`, `minimumOrder`),
+- **Structured numbers:** `pricing` (`perTenGrams`, `minimumOrder`,
+  `modelling`: the „Цена на модела“ section on /prices/),
   `leadTimeWorkingDays`, `rushSurchargePercent`, `maxPieceCm`,
   `freeDeliveryOverEur` (all of Bulgaria), `fileFormats`, `replyWithinHours`,
   `displayAddressEn`.
@@ -189,7 +190,7 @@ It's the reason AI assistants and search engines see one consistent business
   invoices, hours. The auto-blog prompt embeds them verbatim
   (`generate-article.test.js` checks it), and llms.txt lists them.
 - **`neverClaim`:** things no copy may say: SLA/SLS/scanning as our service,
-  same-day work, invoices, unconfirmed modeling prices, invented reviews.
+  same-day work, invoices, modeling prices beyond the facts, transfer of copyright, invented reviews.
 
 **When a fact changes:** edit it here first (the prose fact **and** its
 structured number), rebuild, then update `faq.json` and search the site and

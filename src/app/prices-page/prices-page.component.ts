@@ -1,14 +1,14 @@
 import { Component, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { Router } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 import { IgxAvatarComponent, IgxIconComponent, IgxButtonDirective, IGX_INPUT_GROUP_DIRECTIVES, IGX_SELECT_DIRECTIVES, IGX_CARD_DIRECTIVES } from 'igniteui-angular';
 import { SeoService, faqPageSchema } from '../services/seo.service';
 import { AnalyticsService } from '../services/analytics.service';
 import { FaqComponent, faqFor } from '../shared/faq/faq.component';
 import { BUSINESS } from '../../data/business';
 import { I18nService } from '../i18n/i18n.service';
-import { TranslatePipe } from '../i18n/translate.pipe';
-import type { TranslationKey } from '../i18n/i18n.types';
+import { LocalizePathPipe, TranslatePipe } from '../i18n/translate.pipe';
+import type { TranslationKey, TranslationParams } from '../i18n/i18n.types';
 import pricesMessages from '../../i18n/bg/prices.json';
 
 interface PricingTier {
@@ -24,9 +24,26 @@ interface PricingTier {
   featured?: boolean;
 }
 
+/** A card of the „Цена на модела“ section. Amounts come from business.json `pricing.modelling`. */
+interface ModelPrice {
+  id: string;
+  name: TranslationKey;
+  description: TranslationKey;
+  params?: TranslationParams;
+  amount: number;
+  /** Shows „около“ / "about" before the amount. */
+  approximate?: boolean;
+  unit: TranslationKey;
+  icon: string;
+  colorClass: string;
+}
+
+const MODELLING = BUSINESS.pricing.modelling;
+const PER_TEN_GRAMS = BUSINESS.pricing.perTenGrams;
+
 @Component({
   selector: 'app-prices-page',
-  imports: [FormsModule, IgxAvatarComponent, IgxIconComponent, IgxButtonDirective, IGX_INPUT_GROUP_DIRECTIVES, IGX_SELECT_DIRECTIVES, IGX_CARD_DIRECTIVES, FaqComponent, TranslatePipe],
+  imports: [FormsModule, IgxAvatarComponent, IgxIconComponent, IgxButtonDirective, IGX_INPUT_GROUP_DIRECTIVES, IGX_SELECT_DIRECTIVES, IGX_CARD_DIRECTIVES, FaqComponent, RouterLink, LocalizePathPipe, TranslatePipe],
   templateUrl: './prices-page.component.html',
   styleUrls: ['./prices-page.component.scss']
 })
@@ -38,7 +55,7 @@ export class PricesPageComponent {
     {
       id: 'single-basic',
       name: 'prices.tiers.singleBasic.name',
-      pricePerTenGrams: 0.80,
+      pricePerTenGrams: PER_TEN_GRAMS[0],
       description: 'prices.tiers.singleBasic.description',
       icon: 'view_in_ar',
       colorClass: 'tier-c1'
@@ -46,7 +63,7 @@ export class PricesPageComponent {
     {
       id: 'multi-basic',
       name: 'prices.tiers.multiBasic.name',
-      pricePerTenGrams: 1.00,
+      pricePerTenGrams: PER_TEN_GRAMS[1],
       description: 'prices.tiers.multiBasic.description',
       icon: '3d_rotation',
       colorClass: 'tier-c2'
@@ -54,7 +71,7 @@ export class PricesPageComponent {
     {
       id: 'single-complex',
       name: 'prices.tiers.singleComplex.name',
-      pricePerTenGrams: 1.25,
+      pricePerTenGrams: PER_TEN_GRAMS[2],
       description: 'prices.tiers.singleComplex.description',
       icon: 'layers',
       colorClass: 'tier-c3',
@@ -63,11 +80,61 @@ export class PricesPageComponent {
     {
       id: 'multi-complex',
       name: 'prices.tiers.multiComplex.name',
-      pricePerTenGrams: 1.50,
+      pricePerTenGrams: PER_TEN_GRAMS[3],
       description: 'prices.tiers.multiComplex.description',
       icon: 'palette',
       colorClass: 'tier-c4'
     }
+  ];
+
+  public readonly modelPrices: ModelPrice[] = [
+    {
+      id: 'figure',
+      name: 'prices.model.cards.figure.name',
+      description: 'prices.model.cards.figure.description',
+      params: { rounds: MODELLING.revisionRounds },
+      amount: MODELLING.figure,
+      unit: 'prices.model.perModel',
+      icon: 'draw',
+      colorClass: 'tier-c1'
+    },
+    {
+      id: 'exclusive',
+      name: 'prices.model.cards.exclusive.name',
+      description: 'prices.model.cards.exclusive.description',
+      amount: MODELLING.figureExclusive,
+      unit: 'prices.model.perModel',
+      icon: 'lock',
+      colorClass: 'tier-c2'
+    },
+    {
+      id: 'sample',
+      name: 'prices.model.cards.sample.name',
+      description: 'prices.model.cards.sample.description',
+      amount: MODELLING.samplePrint,
+      unit: 'prices.model.perPiece',
+      icon: 'view_in_ar',
+      colorClass: 'tier-c3'
+    },
+    {
+      id: 'series',
+      name: 'prices.model.cards.series.name',
+      description: 'prices.model.cards.series.description',
+      amount: MODELLING.seriesPrintPerPiece,
+      approximate: true,
+      unit: 'prices.model.perPiece',
+      icon: 'inventory_2',
+      colorClass: 'tier-c4'
+    }
+  ];
+
+  /** What the guide prices are based on: hours of work, hourly rate and the weight of the figurine. */
+  public readonly modelBasis: TranslationParams = { hours: MODELLING.hours, rate: MODELLING.hourlyRate, grams: MODELLING.figureGrams };
+
+  public readonly modelRights: { id: string; icon: string; title: TranslationKey; text: TranslationKey }[] = [
+    { id: 'source', icon: 'image_search', title: 'prices.model.rights.source.title', text: 'prices.model.rights.source.text' },
+    { id: 'grant', icon: 'task_alt', title: 'prices.model.rights.grant.title', text: 'prices.model.rights.grant.text' },
+    { id: 'limits', icon: 'info', title: 'prices.model.rights.limits.title', text: 'prices.model.rights.limits.text' }
   ];
 
   public colorSwatches: { name: TranslationKey; image: string }[] = [
