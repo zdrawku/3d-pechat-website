@@ -80,12 +80,52 @@
   min-width: 0;
 }
 
-.faq-card .faq-card__question {
+.faq-card .faq-card__head {
+  display: flex;
+  align-items: flex-start;
+  gap: rem(2px);
   margin: 0 0 rem(6px);
+}
+
+.faq-card .faq-card__question {
+  margin: 0;
   font-size: rem(16px);
   font-weight: 700;
   line-height: 1.35;
   color: var(--ig-gray-900);
+}
+
+// „#“ link to this question (design variant B). Where there is a mouse it
+// appears on hover or keyboard focus; on touch screens it always shows (some
+// Android phones claim `hover: hover`, hence `pointer: fine` too). Opacity,
+// not display/visibility, so Tab still reaches it.
+.faq-card .faq-card__anchor {
+  flex: none;
+  margin-top: rem(-5px); // centres the 32px button on the question's first line
+  --ig-flat-icon-button-size: #{rem(32px)};
+  --ig-flat-icon-button-foreground: var(--accent-on-tint);
+  --ig-flat-icon-button-hover-foreground: var(--accent-on-tint);
+  --ig-flat-icon-button-focus-foreground: var(--accent-on-tint);
+  --ig-flat-icon-button-hover-background: color-mix(in srgb, var(--ig-primary-500) 12%, transparent);
+  --ig-icon-size: #{rem(18px)};
+  transition: opacity 0.15s ease;
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .faq-card .faq-card__anchor {
+    opacity: 0;
+  }
+
+  .faq__grid > li:hover .faq-card__anchor,
+  .faq__grid > li:target .faq-card__anchor,
+  .faq-card .faq-card__anchor:focus-visible,
+  .faq-card .faq-card__anchor.is-copied {
+    opacity: 1;
+  }
 }
 
 .faq-card .faq-card__answer {

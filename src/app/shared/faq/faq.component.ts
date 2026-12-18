@@ -1,5 +1,7 @@
-import { Component, computed, inject } from '@angular/core';
-import { IGX_CARD_DIRECTIVES, IgxIconComponent } from 'igniteui-angular';
+import { DOCUMENT } from '@angular/common';
+import { Component, DestroyRef, computed, inject, signal } from '@angular/core';
+import { ActivatedRoute, Router } from '@angular/router';
+import { IGX_CARD_DIRECTIVES, IgxIconButtonDirective, IgxIconComponent, IgxTooltipModule } from 'igniteui-angular';
 
 import faqData from '../../../data/faq.json';
 import type { FaqItem } from '../../models/faq.model';
@@ -32,13 +34,51 @@ export function faqFor(i18n: I18nService): FaqItem[] {
  */
 @Component({
   selector: 'app-faq',
-  imports: [IGX_CARD_DIRECTIVES, IgxIconComponent, TranslatePipe],
+  imports: [IGX_CARD_DIRECTIVES, IgxIconComponent, IgxIconButtonDirective, IgxTooltipModule, TranslatePipe],
   templateUrl: './faq.component.html',
   styleUrls: ['./faq.component.scss']
 })
 export class FaqComponent {
   private readonly i18n = inject(I18nService);
+  private readonly router = inject(Router);
+  private readonly route = inject(ActivatedRoute);
+  private readonly document = inject(DOCUMENT);
 
   /** The FAQ in the page's language. */
   protected readonly items = computed(() => faqFor(this.i18n));
+
+  /** The entry whose link was just copied: its „#“ shows a check for 2 s. */
+  protected readonly copiedId = signal<string | null>(null);
+  private copiedReset: ReturnType<typeof setTimeout> | undefined;
+
+  constructor() {
+    inject(DestroyRef).onDestroy(() => clearTimeout(this.copiedReset));
+  }
+
+  /**
+   * The card's „#“: puts …/#faq-<id> in the address bar (replaceUrl, so no
+   * history entry; the router's anchor scrolling brings the card in under the
+   * navbar), then copies that URL. Same flow as the product cards' copy-link
+   * button. Without a clipboard (plain HTTP, some in-app browsers) or when the
+   * write is refused, the address bar still holds the link.
+   */
+  protected async copyLink(id: string): Promise<void> {
+    const fragment = `faq-${id}`;
+    await this.router.navigate([], { relativeTo: this.route, fragment, replaceUrl: true });
+
+    const url = new URL(this.document.location.href);
+    url.hash = fragment;
+    const clipboard = this.document.defaultView?.navigator?.clipboard;
+    if (!clipboard) {
+      return;
+    }
+    try {
+      await clipboard.writeText(url.href);
+    } catch {
+      return;
+    }
+    this.copiedId.set(id);
+    clearTimeout(this.copiedReset);
+    this.copiedReset = setTimeout(() => this.copiedId.set(null), 2000);
+  }
 }
