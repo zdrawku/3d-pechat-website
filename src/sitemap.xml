@@ -314,6 +314,15 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://3dpechat.bg/blog/3d-modelirane-po-ideya-skica-ili-snimka/</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://3dpechat.bg/blog/3d-modelirane-po-ideya-skica-ili-snimka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dpechat.bg/en/blog/custom-3d-modelling-from-idea-sketch-photo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dpechat.bg/blog/3d-modelirane-po-ideya-skica-ili-snimka/"/>
+    <lastmod>2026-12-21T10:00:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 
   <!-- Blog Posts: English -->
   <url>
@@ -394,6 +403,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://3dpechat.bg/en/blog/cryptex-gift-secret-code/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3dpechat.bg/blog/kripteks-podarak-s-taen-kod/"/>
     <lastmod>2026-12-14T10:00:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://3dpechat.bg/en/blog/custom-3d-modelling-from-idea-sketch-photo/</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://3dpechat.bg/blog/3d-modelirane-po-ideya-skica-ili-snimka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dpechat.bg/en/blog/custom-3d-modelling-from-idea-sketch-photo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dpechat.bg/blog/3d-modelirane-po-ideya-skica-ili-snimka/"/>
+    <lastmod>2026-12-21T10:00:00+01:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
