@@ -286,5 +286,18 @@ export const BLOG_POSTS: BlogPost[] = [
     keywords: ['криптекс', 'кутия с код', 'кутия с парола', 'подарък с мистерия', 'таен код', 'подарък с пари', 'подарък за предложение за брак', 'криптекс подарък', 'cryptex'],
     dateModified: new Date('2026-12-14')
   },
+  {
+    id: '23',
+    title: '3D моделиране по идея, скица или снимка: как работи',
+    description: 'Нямате готов 3D модел? Вижте какво да изпратите, как протича моделирането по поръчка, защо офертата е безплатна и от какво зависи цената.',
+    slug: '3d-modelirane-po-ideya-skica-ili-snimka',
+    route: '/blog/3d-modelirane-po-ideya-skica-ili-snimka',
+    date: new Date('2026-12-21'),
+    imageUrl: 'assets/blogs/images/3d-modelirane-po-ideya-skica-ili-snimka-cover.webp',
+    tags: ['3D моделиране', '3D печат', 'по поръчка', 'скица', 'снимка', 'оферта'],
+    author: '3D Печат България',
+    keywords: ['3D моделиране по поръчка', '3D печат по скица', '3D печат по снимка', '3D принтиране', '3D принтер', '3D печат', 'моделиране на фигурка', '3D печат България'],
+    dateModified: new Date('2026-12-21')
+  },
   // Add more blog posts here as you create them
 ];
